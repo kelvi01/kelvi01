@@ -4,8 +4,6 @@
 🎓 BSc Data Science Student at Marwadi University, Rajkot  
 📊 Passionate about Data Science, Machine Learning & AI  
 📚 Currently learning Python, Data Analytics & Machine Learning  
-🤝 Open to collaboration on Data Science projects  
-💬 Ask me about Python, Pandas and Data Analytics  
 ⚡ Fun fact: I love turning data into meaningful insights!
 
 ---
